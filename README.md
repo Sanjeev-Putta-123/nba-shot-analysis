@@ -78,4 +78,4 @@ python -m venv .venv
 | `check_data.py`, `check_official.py`, `robustness.py` | Check the data and the results |
 | `team_ratings.csv` | Ratings for all 30 teams |
 
-I built this project with help from Claude Code, which suggested the method and wrote the download, plotting and checking scripts and the outline of `analysis.py`. I chose to compare all 30 teams and, with its guidance, wrote the core calculations: the points on each shot, the zone values, quality and making, and the correlation between halves.
+I built this project with help from Claude Code, which suggested the method and wrote the download, plotting and checking scripts and the outline of `analysis.py`. I chose to compare all 30 teams and wrote the core calculations: the points on each shot, the zone values, quality and making, and the correlation between halves.
