@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+_claude_version/
+check_steps.py
